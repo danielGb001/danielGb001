@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi there, I'm Ajagboye Sina Daniel 👋
 
-<!--
-**danielGb001/danielGb001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 About Me
 
-Here are some ideas to get you started:
+I'm a Backend Software Developer with professional experience building scalable and secure web applications using **Node.js**. I'm also advancing my expertise in **Java** and **Spring Boot** to develop enterprise-grade backend solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy designing RESTful APIs, optimizing databases, solving real-world problems, and writing clean, maintainable code.
+
+## 🚀 Tech Stack
+
+### Languages
+- JavaScript
+- Java
+- python
+- SQL
+
+### Backend
+- Node.js
+- Express.js
+- Spring Boot
+
+### Databases
+- PostgreSQL
+- MySQL
+- MongoDB
+
+### Tools & Technologies
+- Git & GitHub
+- Docker
+- Postman
+- REST APIs
+- JWT Authentication
+- Maven
+- npm
+- Linux
+
+## 🌱 Currently Learning
+- Spring Boot
+- Spring Security
+- Hibernate/JPA
+- Microservices
+- Docker & Kubernetes
+- System Design
+
+## 🎯 Goals
+- Build scalable enterprise applications with Java
+- Contribute to open-source projects
+- Grow as a backend software engineer
+- Collaborate on impactful software solutions
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/sina-ajagboye/
+- Email: dangabbys@gmail.com
