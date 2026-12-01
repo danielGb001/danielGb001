@@ -18,7 +18,7 @@ I enjoy designing RESTful APIs, optimizing databases, solving real-world problem
 
 **Concepts:** REST APIs, JWT Authentication
 
-**Currently learning:** Microservices, Kubernetes, System Design
+**Comfortable with:** Microservices, Kubernetes, System Design
 
 ## 📂 Featured Projects
 
